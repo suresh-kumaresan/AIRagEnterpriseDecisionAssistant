@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/SampleData/">
+    <File Path="SampleData/SuriInfoTech_Performance_2022_2025.pdf" />
+    <File Path="SampleData/SuriInfoTech_Resource_Utilization_2022_2025.pdf" />
+    <File Path="SampleData/SuriInfoTech_RnD_Strategic_Initiatives_2025.pdf" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="AIRagEnterpriseDecisionAssistant.Api/AIRagEnterpriseDecisionAssistant.Api.csproj" />
+  <Project Path="AIRagEnterpriseDecisionAssistant.Application/AIRagEnterpriseDecisionAssistant.Application.csproj" />
+  <Project Path="AIRagEnterpriseDecisionAssistant.Domain/AIRagEnterpriseDecisionAssistant.Domain.csproj" />
+  <Project Path="AIRagEnterpriseDecisionAssistant.Infrastructure/AIRagEnterpriseDecisionAssistant.Infrastructure.csproj" />
+  <Project Path="AIRagEnterpriseDecisionAssistant.Tests/AIRagEnterpriseDecisionAssistant.Tests.csproj" />
+</Solution>

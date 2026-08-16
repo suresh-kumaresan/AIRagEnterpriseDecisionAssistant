@@ -1,0 +1,6 @@
+@AIRagEnterpriseDecisionAssistant.Api_HostAddress = http://localhost:5057
+
+GET {{AIRagEnterpriseDecisionAssistant.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
